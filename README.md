@@ -25,6 +25,7 @@ Curated resources for WebGL / Three.js
  * smoke effect - https://codepen.io/teolitto/pen/KwOVvL
  * water shader - https://codepen.io/Khangeldy/pen/pgXNMZ
  * Make Background - https://makebackground.io/
+ * procedural rivers and waterfalls in Birdwatching Simulator - https://github.com/buboware/birdwatch
 
 ### For Your Inspiration
  * https://thebookofshaders.com/
